@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![Sales Dashboard](Dashboard_Screenshot.png)
+![Sales Dashboard](Capture_PBI.PNG)
 
 ## Project Overview
 
